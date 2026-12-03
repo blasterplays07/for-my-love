@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>For Mishuu — I Love You So Much</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="wallpaper" aria-label="Living Color I Love You So Much Mishuu ASCII Portrait"></canvas>
+
+  <div id="intro-curtain" role="dialog" aria-label="Open gift for Mishuu">
+    <div class="curtain-heart" aria-hidden="true">&#9829;</div>
+    <div class="curtain-eyebrow">A Little Something Made With Love</div>
+    <h1 class="curtain-title">For Mishuu</h1>
+    <p class="curtain-sub">Turn your sound on, tap below, and move your cursor across the screen.</p>
+    <button id="open-btn" type="button">Tap to Open &#9829;</button>
+  </div>
+
+  <div id="love-caption" aria-live="polite"></div>
+
+  <div id="controls">
+    <button id="view-btn" class="ctrl-btn" type="button" aria-label="Toggle full portrait or close-up view">Full View</button>
+    <button id="replay-btn" class="ctrl-btn" type="button" aria-label="Replay animation">Replay &#8634;</button>
+    <button id="music-toggle" class="ctrl-btn" type="button" aria-label="Play or pause background music">
+      <span class="music-dot" aria-hidden="true"></span>
+      <span class="music-label">Play Music</span>
+    </button>
+  </div>
+
+  <audio id="bg-music" src="music.mp3" loop preload="auto"></audio>
+  <script src="portrait-data.js"></script>
+  <script src="wallpaper.js"></script>
+</body>
+</html>
